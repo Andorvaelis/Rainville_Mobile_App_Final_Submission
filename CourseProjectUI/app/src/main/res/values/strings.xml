@@ -1,0 +1,44 @@
+<resources>
+    // General
+    <string name="app_name">Course Project UI</string>
+    <string name="title">Maintenance Request App</string>
+    <string name="logout">Logout</string>
+
+    // Login screen
+    <string name="login_subtitle">Sign in to submit and track maintenance requests.</string>
+    <string name="username_hint">Enter username</string>
+    <string name="password_hint">Enter password</string>
+    <string name="login_button">Login</string>
+    <string name="login_info">For class purposes, only Username is required.</string>
+
+    // Main screen
+    <string name="main_menu">Main Menu</string>
+    <string name="main_subtitle">Submit and track maintenance issues quickly.</string>
+    <string name="welcome_message">Welcome, Username, submit or view requests below.</string>
+    <string name="submit_request">Submit Request</string>
+    <string name="view_requests">View Requests</string>
+    <string name="general_info">Currently, the username becomes null when returning to the main page again. The view requests page displays the requests, but does not allow opening the Request Details page for any of them. The filter on the view requests page is also not operational. Lastly, it seems like the app is overly slow.</string>
+
+    // Submit Request Screen
+    <string name="submit_title">Submit Requests</string>
+    <string name="title_hint">Enter your request title</string>
+    <string name="location_hint">Enter room or location</string>
+    <string name="priority_hint">Priority Level</string>
+    <string name="description_hint">Describe the issue</string>
+    <string name="submit_new_request">Submit Request</string>
+    <string-array name="priority">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    // View Requests Screen
+    <string-array name="status">
+        <item>Open</item>
+        <item>Closed</item>
+        <item>In Progress</item>
+    </string-array>
+
+    // Request Details screen
+    <string name="detail_title">Request Details</string>
+</resources>
